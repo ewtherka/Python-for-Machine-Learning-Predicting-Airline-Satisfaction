@@ -15,6 +15,7 @@ Mã nguồn notebook của đồ án môn CS116 (Lập trình Python cho Máy h�
 |---|---|---|
 | `00_eda/S6E10_Deep_EDA_Report` | Local | EDA cho báo cáo, không tạo bài nộp |
 | `01_features/feature-store` | Kaggle | Đặc trưng không dùng nhãn thi, `folds.csv` |
+| `02_llr_surrogate/s6e10-great-finetune-colab` | Colab | Fine-tune `distilgpt2` theo định dạng GReaT trên dữ liệu khảo sát gốc, công thức A (batch 32, seed 0, 100 epoch), checkpoint `great_e8` đến `great_e100`. 22 epoch đầu chạy trên Kaggle, phần còn lại trên Colab |
 | `02_llr_surrogate/s6e10-great-fingerprint-colab` | Colab | Chọn checkpoint sinh dữ liệu giống S6E10 nhất, không dùng nhãn (`great_e100`) |
 | `02_llr_surrogate/s6e10-great-llr-colab` | Colab | Chấm log-likelihood ratio (LLR) bằng `distilgpt2` đã fine-tune (công thức A) |
 | `02_llr_surrogate/s6e10-great-recipe-b-colab` | Colab | Fine-tune công thức B (batch 8, seed 1), chấm LLR B và trung bình A + B |
@@ -35,10 +36,6 @@ Mã nguồn notebook của đồ án môn CS116 (Lập trình Python cho Máy h�
 | `05_final_submissions/s6e10-ca-pool-garlgb` | Kaggle | Bài nộp #2 |
 
 Tên trong bảng là tên file, bỏ đuôi `.ipynb`.
-
-## Phần còn thiếu
-
-Notebook fine-tune `distilgpt2` công thức A (batch 32, seed 0, tạo các checkpoint `great_e8` đến `great_e100` trên dữ liệu khảo sát gốc) chưa có trong repo. Cả hai bài nộp cuối đều phụ thuộc gián tiếp vào đầu ra của bước này. Theo ghi chú trong `s6e10-great-recipe-b-colab`, mục 2 của notebook đó dùng lại nguyên script huấn luyện của công thức A, chỉ khác cấu hình.
 
 ## Lưu ý khi chạy lại
 
